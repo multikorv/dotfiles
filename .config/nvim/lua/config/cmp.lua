@@ -136,7 +136,7 @@ vim.lsp.config('tsserver', {
     capabilities = capabilities
 })
 
-vim.lsp.config('pyright', {
+vim.lsp.config('basedpyright', {
     capabilities = capabilities
 })
 
