@@ -110,6 +110,13 @@ require('lazy').setup({
         dependencies = 'nvim-tree/nvim-web-devicons'
     },
 
+    -- Create presentations in nvim
+    {
+        "sotte/presenting.nvim",
+        opts = { },
+        cmd = { "Presenting" },
+    },
+
     -- Telescope fuzzy finder is essential
     {
         'nvim-telescope/telescope.nvim',
@@ -131,7 +138,7 @@ require('lazy').setup({
 
     -- Themes, colors and feel
     'folke/tokyonight.nvim',
-    { 
+    {
         'rose-pine/neovim', 
         name = 'rose-pine' 
     }
