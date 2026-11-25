@@ -16,7 +16,9 @@ require('lazy').setup({
     'nvim-lua/plenary.nvim',
     {
         'nvim-treesitter/nvim-treesitter',
-        build = ':TSUpdate'
+        lazy = false,
+        branch = 'main',
+        build = ':TSUpdate',
     },
 
     -- Requires a nerd font to work properly, essentially a font patched with glyph support
