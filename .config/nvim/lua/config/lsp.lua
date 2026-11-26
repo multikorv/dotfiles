@@ -175,6 +175,18 @@ lsp_config.config('clangd', {
 lsp_config.enable('clangd')
 
 
+lsp_config.config('zls', {
+    cmd = { 'zls' },
+    filetypes = { 'zig', 'zir' },
+    root_markers = {
+        'zls.json',
+        'build.zig',
+        '.git',
+    },
+    workspace_required = false,
+})
+
+lsp_config.enable('zls')
 -- **** ****
 
 -- *** Global mappings ***

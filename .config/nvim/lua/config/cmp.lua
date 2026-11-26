@@ -163,3 +163,7 @@ vim.lsp.config('rust_analyzer', {
 vim.lsp.config('clangd', {
     capabilities = capabilities
 })
+
+vim.lsp.config('zig', {
+    capabilities = capabilities
+})
