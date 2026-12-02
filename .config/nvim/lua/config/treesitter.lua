@@ -1,11 +1,14 @@
 local treesitter = require('nvim-treesitter')
 
+local parsers = { 'c', 'lua', 'vim', 'vimdoc', 'query', 'c_sharp', 'rust', 'python', 'groovy'}
+
 treesitter.setup({
     install_dir = vim.fn.stdpath('data') .. '/site',
-    install = { 'c', 'lua', 'vim', 'vimdoc', 'query', 'c_sharp', 'rust', 'python', 'groovy'},
+    --install = { 'c', 'lua', 'vim', 'vimdoc', 'query', 'c_sharp', 'rust', 'python', 'groovy'},
 
     vim.api.nvim_create_autocmd('FileType', {
-        pattern = { 'c', 'lua', 'vim', 'vimdoc', 'query', 'c_sharp', 'rust', 'python', 'groovy' },
+        pattern = parsers,
+        --pattern = { 'c', 'lua', 'vim', 'vimdoc', 'query', 'c_sharp', 'rust', 'python', 'groovy' },
 
         callback = function()
             -- syntax highlighting, provided by Neovim
@@ -18,6 +21,8 @@ treesitter.setup({
         end,
     })
 })
+
+treesitter.install(parsers)
 
 vim.treesitter.language.register('lua', 'pico8')
 
