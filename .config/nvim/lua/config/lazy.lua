@@ -112,11 +112,10 @@ require('lazy').setup({
         dependencies = 'nvim-tree/nvim-web-devicons'
     },
 
-    -- Create presentations in nvim
+    -- Create presentterm presentations in nvim
     {
-        "sotte/presenting.nvim",
-        opts = { },
-        cmd = { "Presenting" },
+        "Piotr1215/presenterm.nvim",
+        opts = {},
     },
 
     -- Telescope fuzzy finder is essential
